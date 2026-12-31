@@ -1,8 +1,22 @@
 [
   {
+    "title": "Either/Or",
+    "cover": "eitheror.png",
+    "goodreads": 31566320
+  },
+  {
+    "title": "The Ring of the Nibelung",
+    "cover": "nibelung.png",
+    "goodreads": 34879253,
+    "read": "16/11/2026",
+    "rating": 4
+  },
+  {
     "title": "Wilhelm Meister's Apprenticeship",
     "cover": "meister.png",
-    "goodreads": 31566320
+    "goodreads": 31566320,
+    "read": "12/10/2026",
+    "rating": 3
   },
   {
     "title": "Culture and Anarchy",
